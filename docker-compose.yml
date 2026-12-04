@@ -1,0 +1,18 @@
+services:
+  nerdola-game-news:
+    build: .
+    container_name: nerdola-game-news
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      TZ: America/Sao_Paulo
+      DATA_DIR: /data
+      USAGE_LOG: /data/uso-claude.csv
+    ports:
+      - "3022:8000"  # paginas das edicoes
+      - "3023:8001"  # webhook do WAHA (comandos do grupo) - nao exponha na internet
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./secrets:/secrets:ro
+      - ./data:/data
