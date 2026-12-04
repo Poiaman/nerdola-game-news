@@ -71,7 +71,7 @@ docker compose exec nerdola-game-news python -m app.main send owner    # manda s
 
 Quando gostar, troque `SEND_TARGET=group` no `.env` e `docker compose up -d`.
 Para os comandos do grupo, aponte o webhook do WAHA (evento `message`) para
-`http://host.docker.internal:3023/webhook/<WEBHOOK_TOKEN>`.
+`http://host.docker.internal:3023/webhook/waha/<WEBHOOK_TOKEN>`.
 
 ## Personalizar
 
