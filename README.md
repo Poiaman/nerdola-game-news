@@ -36,7 +36,11 @@ semana de 30/11 a 06/12
 ```
 
 A mensagem vai limpa (sem links) e logo depois vem uma segunda com o link da **página completa da edição**
-(capas, lojas, links dos eventos), servida pelo próprio container.
+(capas, lojas, links dos eventos), servida pelo próprio container. É o que a pessoa vê quando clica para ver tudo:
+
+![Página da edição: lançamentos da semana](docs/pagina-lancamentos.png)
+
+![Página da edição: promoções da Steam](docs/pagina-promocoes.png)
 
 ## De onde vem cada parte
 
